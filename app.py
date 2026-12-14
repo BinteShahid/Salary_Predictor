@@ -8,3 +8,4 @@ with open('model.pkl', 'rb') as f:
     model = pickle.load(f)
 
 Salary_Prediction = model.predict([[0.6]])
+st.write(f"The predicted salary for 0.6 years of experience is: {Salary_Prediction[0]}")
